@@ -34,7 +34,7 @@
     "url": "https://nadim66.github.io/portfolio/",
     "image": "https://nadim66.github.io/portfolio/assets/img/profile.jpg",
     "sameAs": ["https://www.linkedin.com/in/nadim-hossen-7b6843171/"],
-    "knowsAbout": ["WordPress", "OpenCart", "PHP", "JavaScript", "MySQL", "CodeIgniter", "Shopify", "Tailwind CSS", "REST API", "Payment Gateway Integration"]
+    "knowsAbout": ["WordPress", "OpenCart", "PHP", "JavaScript", "MySQL", "CodeIgniter", "Shopify", "Tailwind CSS", "REST API", "Payment Gateway Integration", "Git", "GitHub Actions", "CI/CD"]
   }
   </script>
 
@@ -229,7 +229,7 @@
     .private-note svg { width: 16px; height: 16px; }
 
     /* Skills */
-    .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .skill-group { padding: 26px; }
     .skill-group h3 { font-size: 1.05rem; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; }
     .skill-group h3 svg { width: 20px; height: 20px; color: var(--accent); }
@@ -376,6 +376,7 @@
       <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></symbol>
       <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
       <symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M2.5 12.5h19"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5.5" r="2.5"/><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="8.5" r="2.5"/><path d="M6 8v8M18 11c0 4-6 3-11.2 5.6"/></symbol>
       <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.2l2.7 2.6L16 9.5"/></symbol>
       <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></symbol>
       <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6.5 9-6.5"/></symbol>
@@ -464,6 +465,9 @@
         <span class="marquee-item">Shopify</span>
         <span class="marquee-item">Tailwind CSS</span>
         <span class="marquee-item">REST APIs</span>
+        <span class="marquee-item">Git &amp; GitHub</span>
+        <span class="marquee-item">GitHub Actions</span>
+        <span class="marquee-item">CI/CD</span>
         <span class="marquee-item">Payment Gateways</span>
         <span class="marquee-item">HTML5 &amp; CSS3</span>
       </div>
@@ -513,7 +517,7 @@
             <div class="service-icon"><svg><use href="#i-wrench"/></svg></div>
             <h3>Bug Fixing, Speed &amp; Maintenance</h3>
             <p>Keep live production sites fast, secure and running smoothly — long-term.</p>
-            <ul><li>Troubleshooting &amp; bug fixing</li><li>Performance optimization</li><li>Ongoing technical support</li></ul>
+            <ul><li>Troubleshooting &amp; bug fixing</li><li>Performance optimization</li><li>Git workflow &amp; CI/CD deployment</li><li>Ongoing technical support</li></ul>
           </article>
         </div>
       </div>
@@ -614,10 +618,20 @@
             <p>Responsive, fast interfaces</p>
             <div class="chips"><span class="chip">JavaScript</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Tailwind CSS</span></div>
           </div>
-          <div class="card skill-group reveal" style="--d:.15s">
+          <div class="card skill-group reveal">
+            <h3><svg><use href="#i-git"/></svg>DevOps &amp; CI/CD</h3>
+            <p>Version control &amp; automated delivery</p>
+            <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitHub Actions</span><span class="chip">CI/CD Pipelines</span><span class="chip">Automated Deployment</span></div>
+          </div>
+          <div class="card skill-group reveal" style="--d:.05s">
+            <h3><svg><use href="#i-card"/></svg>Integrations</h3>
+            <p>Connecting sites to external services</p>
+            <div class="chips"><span class="chip">Payment Gateways</span><span class="chip">Third-party APIs</span><span class="chip">Data Sync</span></div>
+          </div>
+          <div class="card skill-group reveal" style="--d:.1s">
             <h3><svg><use href="#i-shield"/></svg>Specialties</h3>
             <p>Where I add the most value</p>
-            <div class="chips"><span class="chip">Plugin Dev</span><span class="chip">Payment Gateways</span><span class="chip">Performance</span><span class="chip">Team Leadership</span></div>
+            <div class="chips"><span class="chip">Plugin Dev</span><span class="chip">Performance</span><span class="chip">Bug Fixing</span><span class="chip">Team Leadership</span></div>
           </div>
         </div>
       </div>
@@ -685,7 +699,7 @@
           <div class="card step reveal"><h3>Discover</h3><p>We discuss your goals, requirements and existing setup to define the right scope.</p></div>
           <div class="card step reveal" style="--d:.05s"><h3>Plan</h3><p>Clear plan with features, timeline and the technical approach — before any code.</p></div>
           <div class="card step reveal" style="--d:.1s"><h3>Build &amp; Test</h3><p>Clean, maintainable development with regular updates and thorough testing.</p></div>
-          <div class="card step reveal" style="--d:.15s"><h3>Launch &amp; Support</h3><p>Smooth go-live, performance checks and ongoing maintenance when you need it.</p></div>
+          <div class="card step reveal" style="--d:.15s"><h3>Launch &amp; Support</h3><p>Automated CI/CD deployment, performance checks and ongoing maintenance when you need it.</p></div>
         </div>
       </div>
     </section>
