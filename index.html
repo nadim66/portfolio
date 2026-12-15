@@ -362,7 +362,10 @@
       *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
       .reveal { opacity: 1; transform: none; }
     }
-    .notable-note{color:var(--muted);margin:-6px 0 22px;max-width:720px}
+    .notable-wide{grid-column:1/-1}
+  .notable-wide .highlights{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+  @media (max-width:800px){.notable-wide .highlights{grid-template-columns:1fr}}
+  .notable-note{color:var(--muted);margin:-6px 0 22px;max-width:720px}
   </style>
   <script>
     // Apply saved theme before paint to avoid flash
@@ -688,6 +691,21 @@
         <h3 class="notable-title reveal">Notable work at Encoder IT</h3>
         <p class="notable-note reveal">A few highlights from my current role. Much of my day-to-day work is client and internal projects that can&#39;t be shown publicly.</p>
         <div class="notable-grid">
+          <article class="card notable notable-wide reveal">
+            <div class="service-icon"><svg><use href="#i-brief"/></svg></div>
+            <div class="project-kind">Large-scale platform</div>
+            <h3>WPS World — Freelance Marketplace Platform</h3>
+            <p>A full marketplace platform where clients post work and freelancers bid, with secure payments, contracts and dispute handling — plus a wide set of AI and third-party API integrations.</p>
+            <ul class="highlights">
+              <li><svg><use href="#i-check"/></svg>Bidding, contracts and job workflows</li>
+              <li><svg><use href="#i-check"/></svg>Finance module with escrow payments and dispute resolution</li>
+              <li><svg><use href="#i-check"/></svg>National ID card reading with automatic data extraction</li>
+              <li><svg><use href="#i-check"/></svg>ChatGPT API for sensitive content detection and AI form auto-fill</li>
+              <li><svg><use href="#i-check"/></svg>AI assistant that answers questions about the site</li>
+              <li><svg><use href="#i-check"/></svg>Email campaigns and scheduled reminder emails with cron and the Resend API</li>
+            </ul>
+            <div class="chips"><span class="chip">Marketplace</span><span class="chip">Escrow</span><span class="chip">AWS</span><span class="chip">ChatGPT API</span><span class="chip">Resend</span><span class="chip">Cron</span></div>
+          </article>
           <article class="card notable reveal">
             <div class="service-icon"><svg><use href="#i-filter"/></svg></div>
             <div class="project-kind">Premium WordPress Plugin</div>
@@ -708,6 +726,27 @@
             <h3>AWS Sensitive Content &amp; Face Detection</h3>
             <p>Integrated AWS AI services to automatically detect sensitive content and faces in uploaded media, helping keep platforms safe and moderated.</p>
             <div class="chips"><span class="chip">AWS</span><span class="chip">Content Moderation</span><span class="chip">Face Detection</span></div>
+          </article>
+          <article class="card notable reveal">
+            <div class="service-icon"><svg><use href="#i-api"/></svg></div>
+            <div class="project-kind">API Integrations</div>
+            <h3>Smart Validation &amp; Detection APIs</h3>
+            <p>Integrated real email validation, gender detection from profile photos, weather data and more, so platforms verify users and personalise content automatically.</p>
+            <div class="chips"><span class="chip">REST APIs</span><span class="chip">Email Validation</span><span class="chip">Image Detection</span><span class="chip">Weather</span></div>
+          </article>
+          <article class="card notable reveal">
+            <div class="service-icon"><svg><use href="#i-git"/></svg></div>
+            <div class="project-kind">DevOps</div>
+            <h3>CI/CD with GitHub Actions</h3>
+            <p>Built automated build, test and deployment pipelines with GitHub Actions, so releases go live safely without manual uploads.</p>
+            <div class="chips"><span class="chip">GitHub Actions</span><span class="chip">CI/CD</span><span class="chip">Git</span><span class="chip">Automated Deploy</span></div>
+          </article>
+          <article class="card notable reveal">
+            <div class="service-icon"><svg><use href="#i-cart"/></svg></div>
+            <div class="project-kind">Custom WooCommerce</div>
+            <h3>Tusen Rosor — Custom Checkout &amp; Delivery</h3>
+            <p>Built a fully custom checkout page with custom functionality, plus the delivery and shipping system for the Tusen Rosor online store.</p>
+            <div class="chips"><span class="chip">WooCommerce</span><span class="chip">Custom Checkout</span><span class="chip">Shipping</span><span class="chip">Delivery</span></div>
           </article>
         </div>
       </div>
